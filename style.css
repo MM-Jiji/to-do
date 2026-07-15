@@ -14,10 +14,6 @@
     margin: 50px
 }
 
-/* .container-1 {
-    width: 550px;
-} */
-
 h1 {
     margin-bottom: 25px;
 }
@@ -31,11 +27,12 @@ input {
     font-size: 20px;
 }
 
-button {
+#btn {
     height: 50px;
     width: 50px;
     border-radius: 15px;
     background-color: #000000;
+    cursor: pointer;
 }
 
 svg {
@@ -43,6 +40,39 @@ svg {
     width: 25px;
 }
 
-.remaining-task {
+#remaining-task {
     font-size: 20px;;
+}
+
+.task-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    width: 450px;
+    padding: 15px;
+    margin-bottom: 10px;
+    border: 1px solid #000;
+    border-radius: 15px;
+}
+
+input[type="checkbox"] {
+    margin: 0;
+    padding: 0;
+    width: 12px;
+    height: 12px;
+}
+
+.text-task {
+    margin: 0;
+}
+
+.task-item input {
+    margin: 0;
+}
+
+.btn-delete {
+    margin-left: auto; /* Push button to the right */
+    border: none;
+    background: none;
+    cursor: pointer;
 }
