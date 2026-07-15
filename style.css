@@ -1,0 +1,48 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Pliant", sans-serif;
+}
+
+.flex-container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;  
+    height: 100dvh;   
+    margin: 50px
+}
+
+/* .container-1 {
+    width: 550px;
+} */
+
+h1 {
+    margin-bottom: 25px;
+}
+
+input {
+    width: 400px;
+    border: 0;
+    outline: 0;
+    border-bottom: 2px solid #000000;
+    margin-right: 5px; 
+    font-size: 20px;
+}
+
+button {
+    height: 50px;
+    width: 50px;
+    border-radius: 15px;
+    background-color: #000000;
+}
+
+svg {
+    height: 25px;
+    width: 25px;
+}
+
+.remaining-task {
+    font-size: 20px;;
+}
